@@ -1,0 +1,303 @@
+/* reset style */
+*{
+    padding: 0;
+    margin: 0;
+     font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+/* commo style */
+.common-btn{
+    background-color: #FD6E0A;
+    padding: 0.5px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.outline-btn{
+    background-color: white;
+    padding: 0.5px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
+}
+header{
+    background-color: #FFF8F3;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+nav{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+.logo{
+   font-weight: bold;
+   font-size: 32px;
+}
+.logo-r{
+    color: #FD6E0A;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+}
+
+/* Hero section style */
+.hero-parent-root{
+    background-color: #FFF8F3;
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+#hi{
+    font-weight: 600;
+    font-size: 28px;
+}
+.hero-left p{
+    font-weight: 400;
+    font-size: 20px;
+}
+.hero-left-btn-parent{
+    margin-top: 15px;
+}
+
+
+/* about us css */
+.about-parent{
+    background-color: #FFF8F3;
+    margin: 30px auto;
+    border-radius: 10px;
+    padding: 90px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 20px 0;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.about-box-parent .box{
+    background-color: #f4e6e6;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+
+/* what i do section */
+.what-i-do-parent{
+    margin: 60px auto;
+    text-align: center;
+}
+.what-i-do-card-container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.what-i-do-card-container .what-i-do-card{
+    border: 2px solid #f4e6e6;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.what-i-do-card-container .what-i-do-card h4{
+    margin: 10px 0;
+}
+
+.what-i-do-card-container .what-i-do-card p{
+    color: #757575;
+    font-size: 15px;
+}
+
+
+/* my amazing work section css style */
+.my-amazing-parent{
+    text-align: center;
+}
+
+.gallery{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: 250px;
+    gap:12px;
+    grid-template-areas: 
+    "two one four"
+    "three one five"
+    "three six five";
+    /* height: 10%; */
+}
+
+.gallery img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box-1{
+    grid-area: one;
+}
+.box-2{
+    grid-area: two;
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
+
+/* 
+footer 
+ footer{
+     background-color: #f4e6e6;
+}
+.footer-parent{
+    text-align:center;
+    margin-top: 70px !important;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer form input, footer form textarea{
+    background-color: white;
+    outline: none;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 8px;
+    margin-left: 190px;
+    width: 50%;     
+}
+ 
+.footer-left p{
+    margin: 10px 0;
+}
+
+.footer-icon-parent span{
+    color: #FD6E0A;
+    font-size: 20px;
+}  */
+  footer {
+    background: #FFF8F3;
+    padding: 80px 10%;
+}
+
+.footer-parent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    align-items: start;
+}
+
+.footer-left h2,
+footer h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.footer-left p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.footer-icon-parent {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.footer-icon-parent span {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FD6E0A;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+.footer-icon-parent span:hover {
+    background: #FD6E0A;
+    color: white;
+    transform: translateY(-4px);
+}
+
+footer form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+footer form input,
+footer form textarea {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: .3s;
+}
+
+footer form input:focus,
+footer form textarea:focus {
+    border: 2px solid #FD6E0A;
+}
+
+footer form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+footer button {
+    width: fit-content;
+}
